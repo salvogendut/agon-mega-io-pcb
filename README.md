@@ -14,7 +14,8 @@ This repo also contains a controller detection/testing program. I will release j
 
 There is now a through-hole PCB of this adapter, with a PS/2 mouse socket next to the two joystick ports. It plugs
 straight into the AgonLight2's GPIO connector and uses the same pins as the breadboard build below, so the software is
-unchanged. KiCad project, Gerbers, BOM and assembly notes are in [`hardware/`](hardware/README.md).
+unchanged. KiCad project, Gerbers, BOM and assembly notes are in [`hardware/`](hardware/README.md). It fits
+peteshobby's 3D-printed AgonLight2 + Arcade case with a modified back panel, which is in [`case/`](case/README.md).
 
 | Front | Rear |
 | --- | --- |

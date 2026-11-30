@@ -104,6 +104,14 @@ hobby fabs (JLCPCB, PCBWay, ...) handle.
 Bring-up: before fitting the ICs, plug the board into the AL2. Check that D1 lights, and measure 5 V on DE-9 pin 5 /
 PS/2 pin 4 and 3.3 V at U1/U2 pin 1. Then power off, fit the ICs and run `bin/Joytest.bin`.
 
+## Case
+
+The board fits peteshobby's 3D-printable
+[AgonLight2 + Arcade case](https://www.thingiverse.com/thing:6852183). Print its base, lid and front panel
+unchanged, and use [`../case/agon_back_ps2.stl`](../case/README.md) as the back panel: it is the original panel plus
+an opening for the PS/2 socket. The two support standoffs in the case base meet the underside of this board at the
+`CASE_STANDOFF_1/2` keep-out areas, so keep those areas free of pads if you move parts.
+
 ## Files
 
 | Path | What |
