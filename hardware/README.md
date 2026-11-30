@@ -11,8 +11,12 @@ described in the [main README](../README.md) and uses exactly the same GPIO pins
 | **Top** | **Bottom** |
 | ![3D render, top](images/agon-mega-io-3d-top.png) | ![3D render, bottom](images/agon-mega-io-3d-bottom.png) |
 
-> **Status:** rev 1.0 is a design that passes KiCad ERC and DRC (including schematic parity) with zero errors or
-> warnings. It has **not been fabricated or tested yet**, so please treat the first batch as a prototype.
+> [!WARNING]
+> **This board is an UNTESTED PROTOTYPE.** Rev 1.0 passes KiCad ERC and DRC (including schematic parity) with zero
+> errors or warnings, but it has **not been fabricated or tested yet**. It is provided as is, without warranty of any
+> kind. Anyone who builds or uses it does so entirely at their own risk. We are not responsible for any damage to the
+> AgonLight2, controllers, mouse or any other equipment, or for any other issues caused by building or using this
+> board.
 
 ## Board at a glance
 

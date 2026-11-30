@@ -17,6 +17,10 @@ straight into the AgonLight2's GPIO connector and uses the same pins as the brea
 unchanged. KiCad project, Gerbers, BOM and assembly notes are in [`hardware/`](hardware/README.md). It fits
 peteshobby's 3D-printed AgonLight2 + Arcade case with a modified back panel, which is in [`case/`](case/README.md).
 
+> [!WARNING]
+> The PCB is an **UNTESTED PROTOTYPE**: it has not been fabricated or tested yet. Build and use it at your own risk.
+> We are not responsible for any damage or issues caused by people using it. See [`hardware/`](hardware/README.md).
+
 | Front | Rear |
 | --- | --- |
 | ![PCB 3D render, connector side](hardware/images/agon-mega-io-3d-front.png) | ![PCB 3D render, GPIO side](hardware/images/agon-mega-io-3d-rear.png) |
