@@ -1,10 +1,13 @@
 # Case: back panel with a PS/2 opening
 
-The Mega I/O PCB ([`../hardware`](../hardware/README.md)) fits the 3D-printable
-**"Case for an AgonLight2 with an Arcade Joystick interface"** by *peteshobby*
-([Thingiverse thing:6852183](https://www.thingiverse.com/thing:6852183)), which was designed for the
-AgonLight2 + Agon Arcade board. The only part that needs changing is the back panel, which had no opening for the
-PS/2 mouse socket.
+> **This part is a rework of an existing case for the AgonLight2:**
+> [Case for an AgonLight2 with an Arcade Joystick interface](https://www.thingiverse.com/thing:6852183) by
+> *peteshobby*, available on Thingiverse. The case and all of its parts are peteshobby's design. The only change
+> made here is an extra opening in the back panel.
+
+The original case was designed for the AgonLight2 + Agon Arcade board. The Mega I/O PCB
+([`../hardware`](../hardware/README.md)) fits it as well. The only part that needs changing is the back panel,
+because it had no opening for the PS/2 mouse socket.
 
 ![modified back panel, outside view](agon_back_ps2.png)
 
