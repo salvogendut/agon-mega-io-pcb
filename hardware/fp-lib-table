@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "agon-mega-io")(type "KiCad")(uri "${KIPRJMOD}/agon-mega-io.pretty")(options "")(descr "Agon Mega I/O project footprints"))
+)

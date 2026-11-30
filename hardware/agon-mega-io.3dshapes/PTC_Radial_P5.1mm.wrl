@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Radial PTC resettable fuse, 5.1 mm lead spacing (simplified box/disc approximation)
+Transform { translation 1.0039 -0.2362 1.9685 children [ Shape { appearance Appearance { material Material { diffuseColor 0.950 0.750 0.100 specularColor 0.30 0.30 0.30 shininess 0.40 } } geometry Box { size 2.8346 0.7087 2.2047 } } ] }
+Transform { translation 1.0039 -0.2362 1.9685 children [ Shape { appearance Appearance { material Material { diffuseColor 0.950 0.750 0.100 specularColor 0.30 0.30 0.30 shininess 0.40 } } geometry Box { size 2.2047 0.7087 2.8346 } } ] }
+Transform { translation 1.0039 -0.2362 1.9685 children [ Shape { appearance Appearance { material Material { diffuseColor 0.950 0.750 0.100 specularColor 0.30 0.30 0.30 shininess 0.40 } } geometry Box { size 2.5984 0.7087 2.5984 } } ] }
+Transform { translation 0.0000 0.0000 0.2362 children [ Shape { appearance Appearance { material Material { diffuseColor 0.800 0.800 0.800 specularColor 0.30 0.30 0.30 shininess 0.40 } } geometry Box { size 0.1969 0.1969 1.5748 } } ] }
+Transform { translation 2.0079 -0.4724 0.2362 children [ Shape { appearance Appearance { material Material { diffuseColor 0.800 0.800 0.800 specularColor 0.30 0.30 0.30 shininess 0.40 } } geometry Box { size 0.1969 0.1969 1.5748 } } ] }

@@ -10,6 +10,21 @@ This repo also contains a controller detection/testing program. I will release j
 
 
 
+### PCB version
+
+There is now a through-hole PCB of this adapter, with a PS/2 mouse socket next to the two joystick ports. It plugs
+straight into the AgonLight2's GPIO connector and uses the same pins as the breadboard build below, so the software is
+unchanged. KiCad project, Gerbers, BOM and assembly notes are in [`hardware/`](hardware/README.md).
+
+| Front | Rear |
+| --- | --- |
+| ![PCB 3D render, connector side](hardware/images/agon-mega-io-3d-front.png) | ![PCB 3D render, GPIO side](hardware/images/agon-mega-io-3d-rear.png) |
+| ![PCB 3D render, top](hardware/images/agon-mega-io-3d-top.png) | ![PCB 3D render, bottom](hardware/images/agon-mega-io-3d-bottom.png) |
+
+
+
+
+
 ### How it works (history lesson)
 
 The [Console8](https://heber.co.uk/agon-console8/) was the first system on the [Agon platform](https://agonconsole8.github.io/agon-docs/#what-is-the-agon-light-and-what-is-the-agon-console8) to feature built-in controller and mouse ports (wired in parallel with the GPIO port). Mice use a standard PS/2 connection and protocol. The controllers use the [Atari/Kempston standard](https://deskthority.net/wiki/Atari_interface), where each button is tied to a pin, and when the button is pressed, that pin changes from 5V to ground.
